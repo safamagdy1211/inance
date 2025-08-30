@@ -1,0 +1,256 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    border: none;
+    outline: none;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style-type: none;
+    position:relative;
+}
+:root{
+    --white:white;
+    --myblue:rgb(47, 47, 97);
+    --lightblue:#b8caed;
+    --text:#037bfc;
+    --myblack:black;
+    --orange: rgb(246, 144, 28);
+}
+body{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+header{
+    display: flex;
+    color: var(--white);
+    background-color:var(--lightblue) ;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+nav ul{
+    display:flex;
+    gap:10px;
+}
+.home-link,.INANCE,.Provide,.Repair{
+    color:var(--text);
+}
+.about-link,.service-link,.contactus-link{
+    color:var(--myblack);
+}
+a:hover{
+    color: var(--text);
+}
+.home,.prof{
+    background-color: var(--lightblue);
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 150px;
+    min-height: 100svh;
+}
+.home-container,.prof-container{
+    padding: 10px;
+    font-size: 20px;
+    font-weight: bold;
+}
+.home-container p,.about-container p,.prof-container p{
+    color: rgba(0, 0, 0, 0.603);
+    font-size: 15px;
+}
+.btn{
+    color: var(--white);
+    background-color:var(--orange);
+    width: 150px;
+    height: 40px;
+    font-weight: bold;
+}
+.btn:hover{
+    background-color:var(--lightblue);
+    border-color: var(--orange);
+    border:solid 1px;
+    color: var(--orange);
+}
+footer{
+    background-color: var(--myblue);
+    color: var(--white);
+    text-align: center;
+    padding: 20px;
+}
+.dives{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    font-size: 20px;
+    flex-wrap: wrap; 
+}
+.dives div{
+    box-shadow: 0px 0px 10px gray;
+    width:25%;
+    text-align: center;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    bottom: 100px;
+}
+.dives div:nth-child(1){
+    background-color: var(--white);
+}
+.dives div:nth-child(2){
+    background-color: var(--orange);
+    color: var(--white);
+}
+.dives div:nth-child(3){
+    background-color: var(--white);
+}
+.dives div:hover{
+    background-color: var(--orange);
+    color: var(--white);
+}
+.about-container{
+    padding:10px;
+    font-weight: bold;
+    height: 70svh;
+}
+h3{
+    font-size: 30px;
+}
+.read-btn{
+    background-color: var(--text);
+    color: var(--white);
+    width: 120px;
+    height: 40px;
+    font-weight: bold;
+}
+.about{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 100px;
+    gap: 50px;
+    min-height: 100svh;
+}
+.about-image{
+    width: 600px;
+}
+.img{
+    height: 85svh;
+}
+.services{
+    text-align: center;
+    margin: 80px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100svh;
+}
+.ser{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 30px;
+    flex-wrap: wrap;
+}
+.ser div{
+    box-shadow: 0px 0px 10px gray;
+    width: 350px;
+    text-align: center;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.ser div i{
+    font-size: 40px;
+}
+.ser div h2{
+    font-size: 20px;
+}
+.ser div:hover{
+    background-color: var(--orange);
+    color: var(--white);
+}
+.ser div span{
+    width: 320px;
+}
+.contactus-container{
+    display: flex;
+    justify-content: space-around;
+    align-items: start;
+    gap: 10px;
+}
+.contactus-container form input{
+    box-shadow: 0px 0px 10px rgba(128, 128, 128, 0.577);
+    width:650px;
+    height:40px;
+    padding: 10px;
+}
+.contact{
+    padding: 20px;
+    margin:100px 10px;
+    min-height: 80svh;
+}
+.contactus-container iframe{
+    width: 700px;
+    height: 400px;
+}
+.message{
+    min-height: 100px;
+}
+.more-btn{
+    background-color: var(--text);
+    color: var(--white);
+    width: 120px;
+    height: 40px;
+    font-weight: bold;
+}
+.more-btn:hover{
+    background-color: var(--white);
+    color: var(--text);
+    border: var(--text) 1px solid;
+}
+.menu-icon{
+    display: none;
+    font-size: 30px;
+    color: var(--text);
+    cursor: pointer;
+}
+@media(max-width:768px){
+    .prof-image{
+        display: none;
+    }
+    .home,.about,.services,.contact{
+        flex-direction: column;
+    }
+    .home-image{
+        width: 80%;
+    }
+    .ser,.dives{
+        flex-wrap: wrap;
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+    }
+    nav ul{
+        display: none;
+    }
+    .menu-icon{
+        display: block;
+    }
+    .dives div,.ser div{
+        width:100%;
+        margin:0px auto;
+    }
+    .contactus-container{
+        flex-direction: column;
+    }
+   .contactus-container iframe{
+        width:100%;
+    }
+}
